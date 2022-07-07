@@ -13,7 +13,7 @@ Comments are placed inside /*...*/ blocks and do not affect the program's execut
 names chosen for variables, structs, and functions must follow these rules:
 - They must only contain letters, digits, and underscores.
 - They must not start with numbers.
-- They must not be a [keyword](keywords).
+- They must not be a [keyword](#keywords).
 - All function names must be unique.
 - All struct names must be unique.
 - All variable names must be unique in their scope.
