@@ -3,13 +3,17 @@ Codes of this language are written in files with ```.cmm``` file extension. thes
 1. Struct Declarations
 2. Function Declarations
 3. Main Block
-note that these parts must appear in that exact order.
+
+Note that these parts must appear in that exact order. The program starts by running the main block.
+
 ### General Syntax Rules
 C-- distinguishes lowercase and uppercase letters. "Space" and "Tab" characters do not affect the output.
 ### Comments
 Comments are placed inside /*...*/ blocks and do not affect the program's execution. 
-
-## Naming Rules
+```
+/*this is a comment*/
+```
+### Naming Rules
 names chosen for variables, structs, and functions must follow these rules:
 - They must only contain letters, digits, and underscores.
 - They must not start with numbers.
@@ -18,23 +22,35 @@ names chosen for variables, structs, and functions must follow these rules:
 - All struct names must be unique.
 - All variable names must be unique in their scope.
 
+## Structs
+
+## Functions
+
+## Main
+
+## Data Types
+### Base Types
+```int``` and ```bool``` are two base types supported in C--.
+
+### List
+As suggested by its name, ```list``` is a list containing several elements of the same type. List elements can have one of the following types: ```int```, ```bool```, ```struct```, and ```list```. List cannot be initiated. two built-in functions work with lists:
+- ```append(list , element)``` : Adds a new element to list.
+- ```size(list)``` : Returns current length of the list.
+
+### Fptr
+
+## Variables
+
+## Operators
+
+## if Block
+
+## while Block
+
+## Sample Program
+
 here is a simple code in this language:
-```
-struct A begin
-    bool var1
-    bool var2
-end
 
-/*this is a comment*/
-
-bool B(struct A a)
-    return a.var1
-
-main() begin
-    struct A a1
-    display(B(a1))
-end
-```
 
 ### Keywords
 There are 21 total keywords in this language, all of which are listed below.
